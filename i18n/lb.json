@@ -9,6 +9,7 @@
 	"missedpages-nav-recent": "Rezent",
 	"missedpages-nav-ignored": "Ignoréiert",
 	"missedpages-trend": "Tendenz",
+	"missedpages-sparkline-title": "$1 {{PLURAL:$1|Säitenopruff|Säitenopriff}} iwwer $2 {{PLURAL:$2|Dag|Deeg}}",
 	"missedpages-count": "Zuel",
 	"missedpages-id": "ID",
 	"missedpages-datetime": "Datum an Auerzäit",
