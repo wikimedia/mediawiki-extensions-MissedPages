@@ -1,0 +1,27 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"missedpages": "رہ ڳئے صفحے",
+	"missedpages-desc": "404 (صفحہ کائنی لبھیا) غلطیاں دا خلاصہ ݙیندا ہے، تے انہاں کوں ری ڈائریکٹ کرݨ یا نظرانداز کرݨ دا تیز طریقہ ݙیندا ہے۔",
+	"missedpages-special-page-title": "رہ ڳئے صفحے",
+	"missedpages-nav": "مقبول",
+	"missedpages-nav-recent": "حالیہ",
+	"missedpages-nav-ignored": "نظر انداز تھیا",
+	"missedpages-trend": "رجحان",
+	"missedpages-sparkline-title": "$2 {{PLURAL:$2|ݙینہ}} وچ $1 {{PLURAL:$1|صفحہ نظر|صفحہ نظراں}}",
+	"missedpages-count": "گنتی",
+	"missedpages-id": "شناخت",
+	"missedpages-datetime": "تریخ تے ویلا",
+	"missedpages-page": "صفحہ",
+	"missedpages-actions": "عمل",
+	"missedpages-redirect": "ری ڈائریکٹ کرو",
+	"missedpages-redirect-desc": "ایں صفحے کیتے ری ڈائریکٹ شامل کرو۔",
+	"missedpages-redirect-comment": "MissedPages نے ری ڈائریکٹ شامل کیتا۔",
+	"missedpages-delete": "مٹاوو",
+	"missedpages-delete-desc": "ایں صفحے دے اندراج لاگ وچوں مٹاوو۔",
+	"missedpages-ignore": "نظر انداز کرو",
+	"missedpages-ignore-desc": "مستقبل وچ ایں صفحے کوں نظر انداز کرو جݙاں ایہ 404 غلطی ݙیوے۔"
+}
